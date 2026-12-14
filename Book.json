@@ -23,7 +23,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -52,7 +52,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -134,6 +134,10 @@
                     "label": "Text"
                 },
                 {
+                    "name": "uri",
+                    "label": "URI"
+                },
+                {
                     "name": "valuesuggest:ndeterms:wikipers",
                     "label": "NDE: Wikidata: persons"
                 },
@@ -152,8 +156,13 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
-            "data_types": [],
+            "o:default_lang": "en",
+            "data_types": [
+                {
+                    "name": "literal",
+                    "label": "Text"
+                }
+            ],
             "vocabulary_namespace_uri": "https:\/\/schema.org\/",
             "vocabulary_label": "Schema.org",
             "local_name": "description",
@@ -164,7 +173,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -289,7 +298,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -310,11 +319,45 @@
             "label": "shortDescription"
         },
         {
+            "o:alternate_label": "Number of pages",
+            "o:alternate_comment": null,
+            "o:is_required": false,
+            "o:is_private": false,
+            "o:default_lang": "en",
+            "data_types": [
+                {
+                    "name": "literal",
+                    "label": "Text"
+                }
+            ],
+            "vocabulary_namespace_uri": "http:\/\/purl.org\/ontology\/bibo\/",
+            "vocabulary_label": "Bibliographic Ontology",
+            "local_name": "numPages",
+            "label": "number of pages"
+        },
+        {
+            "o:alternate_label": "Size",
+            "o:alternate_comment": null,
+            "o:is_required": false,
+            "o:is_private": false,
+            "o:default_lang": "en",
+            "data_types": [
+                {
+                    "name": "literal",
+                    "label": "Text"
+                }
+            ],
+            "vocabulary_namespace_uri": "https:\/\/schema.org\/",
+            "vocabulary_label": "Schema.org",
+            "local_name": "size",
+            "label": "size"
+        },
+        {
             "o:alternate_label": "Language",
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -335,7 +378,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -382,11 +425,11 @@
             "label": "volumeNumber"
         },
         {
-            "o:alternate_label": "ISBN",
+            "o:alternate_label": "Callnumber",
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -395,15 +438,15 @@
             ],
             "vocabulary_namespace_uri": "https:\/\/schema.org\/",
             "vocabulary_label": "Schema.org",
-            "local_name": "isbn",
-            "label": "isbn"
+            "local_name": "identifier",
+            "label": "identifier"
         },
         {
-            "o:alternate_label": "Call number",
-            "o:alternate_comment": null,
+            "o:alternate_label": "Item location",
+            "o:alternate_comment": "Geonames van ICL ",
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -424,7 +467,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -441,7 +484,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": true,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "literal",
@@ -462,7 +505,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "valuesuggest:geonames:geonames",
@@ -479,7 +522,7 @@
             "o:alternate_comment": null,
             "o:is_required": false,
             "o:is_private": false,
-            "o:default_lang": null,
+            "o:default_lang": "en",
             "data_types": [
                 {
                     "name": "valuesuggest:ndeterms:wikiall",
